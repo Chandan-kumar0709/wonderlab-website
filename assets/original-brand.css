@@ -6,7 +6,7 @@ html { scroll-padding-top: calc(var(--header-height) + 20px); }
 .brand, .brand-light { flex-shrink: 0; }
 .brand-logo, .brand-light .brand-logo {
   display: block; width: 260px; max-width: 100%; height: auto;
-  object-fit: contain; background: #fff; opacity: 1; filter: none; mix-blend-mode: normal;
+  object-fit: contain; background: transparent; opacity: 1; filter: none; mix-blend-mode: normal;
 }
 #site-footer { background: #fff; border-top: 1px solid #d9dfe2; color: #112C48; }
 #site-footer .brand { display: block; width: 100%; max-width: 340px; }
@@ -99,7 +99,7 @@ html { scroll-padding-top: calc(var(--header-height) + 20px); }
 
 /* Pre-launch polish. White JPEG canvas blends into cream without changing artwork. */
 #site-header,#site-footer,#primary-nav { background: #fbfaf6; }
-.brand-logo,.brand-light .brand-logo { background: transparent; mix-blend-mode: multiply; }
+.brand-logo,.brand-light .brand-logo { background: transparent; mix-blend-mode: normal; }
 #primary-nav a { white-space: nowrap; }
 .home-hero { display: block; min-height: 0; padding-block: clamp(40px,6vw,84px); }
 .home-hero .hero-copy { max-width: 850px; }
