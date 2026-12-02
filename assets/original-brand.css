@@ -89,3 +89,10 @@ html { scroll-padding-top: calc(var(--header-height) + 20px); }
 /* Original educator portrait, without cropping or decorative overlay. */
 .teacher-photo:has(> img) { min-height: 0; background: #f4f4f4; align-self: start; }
 .teacher-photo > img { display: block; width: 100%; height: auto; object-fit: contain; }
+
+/* Clean text-only internal heroes; preserve original brand and photography. */
+.page-hero { display: block; min-height: 0; padding-block: clamp(44px, 7vw, 88px); background: #112C48; }
+.page-hero::before, .page-hero::after { content: none; display: none; }
+.page-hero > .lead { margin-bottom: 0; max-width: 680px; }
+.page-hero h1 { max-width: 950px; }
+@media (max-width: 820px) { .page-hero { padding-block: 44px; } }
