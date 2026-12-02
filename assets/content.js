@@ -12,5 +12,7 @@ window.WONDERLAB = {
   },
   levels: ['Primary 3', 'Primary 4', 'Primary 5', 'Primary 6'],
   classSize: 'Maximum 8 students per class',
-  trial: { qrCode: '', whatsappUrl: '' }
+  whatsappNumber: '',
+  testimonials: [],
+  trial: { qrCode: '', whatsappUrl: '', announcementEnabled: false, startDateLabel: '7 Dec' }
 };
