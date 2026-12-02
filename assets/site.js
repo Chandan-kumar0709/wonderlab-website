@@ -7,7 +7,7 @@
     ['Our Approach', 'our-approach.html', 'approach'],
     ['Science Programmes', 'programmes.html', 'programmes'],
     ['Class Schedules', 'class-schedules.html', 'schedules'],
-    ['Our Teacher', 'our-teacher.html', 'teacher']
+    ['Academic Director &amp; Lead Educator', 'our-teacher.html', 'teacher']
   ];
   const active = document.body.dataset.page;
   const nav = pages.map(([label, href, key]) => `<a href="${href}"${active === key ? ' aria-current="page"' : ''}>${label}</a>`).join('');
@@ -19,7 +19,7 @@
   const brand = escapeHtml(c.brand || 'Wonderlab');
   const address = Array.isArray(c.address) ? c.address.map(escapeHtml).join('<br>') : '';
   const mapUrl = escapeHtml(c.mapUrl || '');
-  if (footer) footer.innerHTML = `<div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="index.html" aria-label="Wonderlab home"><img class="brand-logo" src="assets/brand/original/wonderlabLogo.jpeg" alt="Wonderlab — Where Curiosity Meets Clarity" width="1774" height="887"></a><p>${tagline}</p></div><div class="footer-col"><p class="footer-heading">Explore</p><a href="our-approach.html">Our Approach</a><a href="programmes.html">Science Programmes</a><a href="class-schedules.html">Class Schedules</a><a href="our-teacher.html">Our Teacher</a></div><div class="footer-col"><p class="footer-heading">Get in touch</p><a href="trial-classes.html">Trial Classes</a><a href="contact.html">Contact</a><a href="mailto:${email}">${email}</a></div><div class="footer-address"><p class="footer-heading">Find us</p><address>${address}</address><a href="${mapUrl}" target="_blank" rel="noopener noreferrer">Get directions to Wonderlab</a></div></div><div class="footer-bottom"><span>© 2026 ${brand}. All rights reserved.</span><span>Made for curious minds <b>✳</b></span></div>`;
+  if (footer) footer.innerHTML = `<div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="index.html" aria-label="Wonderlab home"><img class="brand-logo" src="assets/brand/original/wonderlabLogo.jpeg" alt="Wonderlab — Where Curiosity Meets Clarity" width="1774" height="887"></a><p>${tagline}</p></div><div class="footer-col"><p class="footer-heading">Explore</p><a href="our-approach.html">Our Approach</a><a href="programmes.html">Science Programmes</a><a href="class-schedules.html">Class Schedules</a><a href="our-teacher.html">Academic Director &amp; Lead Educator</a></div><div class="footer-col"><p class="footer-heading">Get in touch</p><a href="trial-classes.html">Trial Classes</a><a href="contact.html">Contact</a><a href="mailto:${email}">${email}</a></div><div class="footer-address"><p class="footer-heading">Find us</p><address>${address}</address><a href="${mapUrl}" target="_blank" rel="noopener noreferrer">Get directions to Wonderlab</a></div></div><div class="footer-bottom"><span>© 2026 ${brand}. All rights reserved.</span><span>Made for curious minds <b>✳</b></span></div>`;
   const toggle = document.querySelector('.menu-toggle'); const primaryNav = document.getElementById('primary-nav');
   if (toggle && primaryNav) {
     const mobileMenu = window.matchMedia('(max-width: 1000px)');

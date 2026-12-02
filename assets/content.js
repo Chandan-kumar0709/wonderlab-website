@@ -6,7 +6,8 @@ window.WONDERLAB = {
   address: ['271 Bukit Timah Road,', '#04-03 Balmoral Plaza,', 'Singapore 259708'],
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=271%20Bukit%20Timah%20Road%20%2304-03%20Balmoral%20Plaza%20Singapore%20259708',
   teacher: {
-    name: 'Mrs Jayakody',
+    name: 'Sharon Jaya',
+    role: 'Academic Director & Lead Educator',
     focus: ['Conceptual understanding', 'Critical thinking', 'Metacognitive skills', 'Scientific keywords', 'Confident independent learning']
   },
   levels: ['Primary 3', 'Primary 4', 'Primary 5', 'Primary 6'],

@@ -85,3 +85,7 @@ html { scroll-padding-top: calc(var(--header-height) + 20px); }
   .trial-details > .button { display: flex; width: 100%; min-height: 48px; }
   .trial-band { padding: 32px 20px; }
 }
+
+/* Original educator portrait, without cropping or decorative overlay. */
+.teacher-photo:has(> img) { min-height: 0; background: #f4f4f4; align-self: start; }
+.teacher-photo > img { display: block; width: 100%; height: auto; object-fit: contain; }
